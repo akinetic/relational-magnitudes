@@ -1,0 +1,31 @@
+{
+  "title": "Relational Magnitudes",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Kinetic, Alex"
+    }
+  ],
+  "description": "<p>Relational Magnitudes are invariant vectorial quantities that conserve their value and form under transformations of translation and rotation.</p>\n<p>Web in English: <a href='https://akinetic.github.io/relational-magnitudes/'>https://akinetic.github.io/relational-magnitudes/</a></p>\n<p>PDF in English: <a href='https://akinetic.github.io/relational-magnitudes/paper.pdf'>https://akinetic.github.io/relational-magnitudes/paper.pdf</a></p>\n<p>Web in Spanish: <a href='https://akinetic.github.io/relational-magnitudes/es/'>https://akinetic.github.io/relational-magnitudes/es/</a></p>\n<p>PDF in Spanish: <a href='https://akinetic.github.io/relational-magnitudes/es/trabajo.pdf'>https://akinetic.github.io/relational-magnitudes/es/trabajo.pdf</a></p>",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "vector invariance",
+    "invariance principles",
+    "relational mechanics",
+    "classical mechanics",
+    "mathematical physics",
+    "kinematics",
+    "relative motion",
+    "reference frames",
+    "coordinate transformations",
+    "coriolis effect",
+    "centrifugal force",
+    "cross product",
+    "vector calculus",
+    "differential equations",
+    "physics education"
+  ]
+}
